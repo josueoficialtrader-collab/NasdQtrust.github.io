@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nasdaq Q Trust (NQT) - El Futuro Financiero</title>
+    <!-- Modern Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Background Canvas for animations -->
+    <canvas id="bg-canvas"></canvas>
+    <div class="overlay"></div>
+
+    <main class="container">
+        <!-- Header / Main Title -->
+        <header class="hero-section">
+            <h1 class="glitch-title" data-text="Nasdaq Q Trust (NQT)">Nasdaq Q Trust <span
+                    class="nqt-highlight">(NQT)</span></h1>
+            <p class="subtitle">La Evolución de la Inversión Inteligente</p>
+        </header>
+
+        <!-- Motivation Banner -->
+        <section class="glass-panel motivation-banner">
+            <div class="glow-border"></div>
+            <p>
+                <i class="fa-solid fa-rocket neon-icon"></i>
+                "Únete a la revolución financiera y sé parte del futuro con NQT. Nuestro proyecto simula al Nasdaq y
+                busca crecer su capitalización a lo largo de los meses."
+            </p>
+        </section>
+
+        <!-- Action Grid -->
+        <section class="action-grid">
+            <!-- PancakeSwap Card -->
+            <div class="glass-card action-card">
+                <div class="card-glow primary-glow"></div>
+                <h2><i class="fa-solid fa-p"></i> PancakeSwap</h2>
+                <p>Cómo comprar NQT en PancakeSwap:</p>
+                <div class="token-address-container">
+                    <span class="label">Token ID:</span>
+                    <code class="token-id" id="token-id">0xFb64c26FaffCfC486EABFca9d65E254e4cD0C3D2</code>
+                    <button class="copy-btn" id="copy-btn" title="Copiar Token">
+                        <i class="fa-regular fa-copy"></i>
+                    </button>
+                </div>
+                <a href="https://pancakeswap.finance/swap?outputCurrency=0xFb64c26FaffCfC486EABFca9d65E254e4cD0C3D2"
+                    target="_blank" rel="noopener noreferrer" class="neon-button primary-btn">
+                    <span>Comprar en PancakeSwap</span>
+                    <i class="fa-solid fa-arrow-right-long hover-arrow"></i>
+                </a>
+            </div>
+
+            <!-- YouTube Tutorial Card -->
+            <div class="glass-card action-card tutorial-card">
+                <div class="card-glow tertiary-glow"></div>
+                <h2><i class="fa-brands fa-youtube"
+                        style="color: #ff0d3b; text-shadow: 0 0 10px rgba(255,13,59,0.5);"></i> Tutorial Paso a Paso
+                </h2>
+                <p>Aprende a conectar MetaMask a PancakeSwap y transferir BNB para comprar NQT:</p>
+                <div class="video-container"
+                    style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 8px; width: 100%; border: 1px solid var(--glass-border);">
+                    <a href="https://youtu.be/U3_GlA0To90?si=JpwQXIPB9M0WHNpH" target="_blank" rel="noopener noreferrer"
+                        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; background-color: #0b0f19; text-decoration: none; overflow: hidden;"
+                        class="youtube-thumbnail-link">
+                        <img src="https://img.youtube.com/vi/U3_GlA0To90/maxresdefault.jpg"
+                            onerror="this.src='https://img.youtube.com/vi/U3_GlA0To90/mqdefault.jpg';"
+                            alt="Ver tutorial en YouTube"
+                            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.5;">
+                        <div
+                            style="position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 12px;">
+                            <i class="fa-brands fa-youtube"
+                                style="font-size: 4.5rem; color: #ff0d3b; filter: drop-shadow(0 0 20px rgba(255,13,59,0.8));"></i>
+                            <span
+                                style="color: #ffffff; font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1rem; letter-spacing: 1px; text-shadow: 0 4px 6px rgba(0,0,0,0.9); background: rgba(10, 14, 23, 0.7); padding: 8px 20px; border-radius: 30px; border: 1px solid rgba(0, 243, 255, 0.3); backdrop-filter: blur(5px); box-shadow: 0 0 15px rgba(0, 243, 255, 0.2);">Mirar
+                                en YouTube</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- CoinMarketCap Card -->
+            <div class="glass-card action-card">
+                <div class="card-glow secondary-glow"></div>
+                <h2><i class="fa-solid fa-chart-line"></i> CoinMarketCap</h2>
+                <p>Sigue el desarrollo de NQT en tiempo real:</p>
+                <div class="mini-chart-placeholder">
+                    <!-- A CSS-only animated chart representation to simulate tracking -->
+                    <div class="chart-bar b1"></div>
+                    <div class="chart-bar b2"></div>
+                    <div class="chart-bar b3"></div>
+                    <div class="chart-bar b4"></div>
+                    <div class="chart-bar b5"></div>
+                    <div class="chart-bar b6"></div>
+                </div>
+                <a href="https://dex.coinmarketcap.com/es/token/bsc/0xfb64c26faffcfc486eabfca9d65e254e4cd0c3d2/"
+                    target="_blank" rel="noopener noreferrer" class="neon-button secondary-btn">
+                    <span>Ver en CoinMarketCap</span>
+                    <i class="fa-solid fa-arrow-right-long hover-arrow"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- Footer / Closing Message -->
+        <footer class="glass-panel footer-msg">
+            <h3 class="gradient-text">CRYPTOCURRENCY-</h3>
+            <p>Posiciónate hoy. Mantén <span class="nqt-highlight">NQT</span> a largo plazo (Hold 1 Año) y prepárate
+                para un crecimiento exponencial. El futuro pertenece a los pioneros. <span
+                    class="emoji-glow">🚀💎📈</span></p>
+            <p class="final-brand">NQT NasdQtrust</p>
+        </footer>
+    </main>
+
+    <!-- Main Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
